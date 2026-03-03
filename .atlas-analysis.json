@@ -1,0 +1,149 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "FTL",
+  "projectDescription": "Zero-trust control plane for AI coding agents with shadow credentials and isolated sandbox execution",
+  "theme": "aspen",
+  "primaryColor": "#0066CC",
+  "lightColor": "#3399FF",
+  "darkColor": "#003D7A",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/how-it-works",
+              "concepts/shadow-credentials",
+              "concepts/sandbox-architecture",
+              "concepts/zero-trust"
+            ]
+          },
+          {
+            "group": "Agents",
+            "pages": [
+              "agents/overview",
+              "agents/claude-code",
+              "agents/codex",
+              "agents/aider",
+              "agents/kiro"
+            ]
+          },
+          {
+            "group": "Configuration",
+            "pages": [
+              "configuration/ftlconfig",
+              "configuration/credentials",
+              "configuration/project-setup"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/test-generation",
+              "features/credential-proxy",
+              "features/diff-review",
+              "features/linting-guardrails",
+              "features/interactive-shell"
+            ]
+          },
+          {
+            "group": "AWS Integration",
+            "pages": [
+              "aws/overview",
+              "aws/s3-snapshots",
+              "aws/secrets-manager",
+              "aws/bedrock-guardrails",
+              "aws/cloudwatch-tracing"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI Reference",
+        "groups": [
+          {
+            "group": "Commands",
+            "pages": [
+              "cli/setup",
+              "cli/init",
+              "cli/code",
+              "cli/auth",
+              "cli/config",
+              "cli/snapshots",
+              "cli/logs"
+            ]
+          },
+          {
+            "group": "Interactive Shell",
+            "pages": [
+              "cli/shell-overview",
+              "cli/shell-commands"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Advanced",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "advanced/container-lifecycle",
+              "advanced/snapshot-system",
+              "advanced/proxy-architecture",
+              "advanced/security-model"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "troubleshooting/common-issues",
+              "troubleshooting/docker-setup",
+              "troubleshooting/aws-setup"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/contributing",
+              "development/architecture-overview",
+              "development/extending-agents"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Zero-trust Docker sandbox isolation",
+    "Shadow credential injection",
+    "Multi-agent support (Claude Code, Codex, Aider, Kiro)",
+    "Parallel adversarial test generation",
+    "HTTP/HTTPS credential-swap proxy",
+    "Credential and dangerous operation linting",
+    "AWS integration (S3, Secrets Manager, Bedrock Guardrails, CloudWatch)",
+    "Interactive shell with session management",
+    "Persistent container reuse",
+    "Human-in-the-loop approval workflow"
+  ],
+  "publicApiSurface": [
+    "ftl setup - One-time machine setup wizard",
+    "ftl init - Initialize project with .ftlconfig",
+    "ftl code <task> - Run coding task in sandbox",
+    "ftl auth <key> <value> - Save credentials",
+    "ftl config --aws - Configure AWS integration",
+    "ftl snapshots - List and manage project snapshots",
+    "ftl logs - View session audit log",
+    "ftl - Interactive shell mode"
+  ]
+}
